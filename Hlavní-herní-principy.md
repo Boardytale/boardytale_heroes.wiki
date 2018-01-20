@@ -12,15 +12,15 @@
   * Precisnost
   * Zkušenost
 * Herní vlastnosti
- * Životy
- * Brnění
- * Zranění  
- * Cena
- * Dostřel
- * Rychlost
- * Schopnosti
+  * Životy
+  * Brnění
+  * Zranění  
+  * Cena
+  * Dostřel
+  * Rychlost
+  * Schopnosti
 * Herní vlastnosti mají maxima, které nelze překonat žádnými atributy ani předměty. Maxima se vztahují také na schopnosti a žádnou schopností nelze ani částečně překonat daná maxima. Tato maxima jsou
- * Brnění - 4
- * Zranění - 0 9 9 9 9 9 
- * Dostřel - 7
- * Rychlost - 7
+  * Brnění - 4
+  * Zranění - 0 9 9 9 9 9 
+  * Dostřel - 7
+  * Rychlost - 7
