@@ -11,6 +11,7 @@
   * Spiritualita
   * Precisnost
   * Zkušenost
+  * Dohled
 * Herní vlastnosti
   * Životy
   * Brnění
