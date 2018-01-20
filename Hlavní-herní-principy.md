@@ -21,6 +21,6 @@
   * Schopnosti
 * Herní vlastnosti mají maxima, které nelze překonat žádnými atributy ani předměty. Maxima se vztahují také na schopnosti a žádnou schopností nelze ani částečně překonat daná maxima. Tato maxima jsou
   * Brnění - 4
-  * Zranění - 0 9 9 9 9 9 
-  * Dostřel - 7
+  * Zranění - 0 9 9 9 9 9 + 1k6 v případě, že v prvním hodu padne 6
+  * Dostřel - 7 -> žádným způsobem nelze ovlivnit cizí jednotku, která na začátku kola stojí více, než 7 polí od jednotky na tahu
   * Rychlost - 7
