@@ -4,13 +4,13 @@
 * Hráč může kromě hrdiny ovládat i další jednotky pod jeho vedením
 * Příběh končí smrtí hrdiny, není-li smrt hrdiny součástí příběhu
 * Každá jednotka má atributy, které určují její hlavní herní vlastnosti. Těmito atributy jsou
- * Síla
- * Obratnost
- * Inteligence
- * Energie
- * Spiritualita
- * Precisnost
- * Zkušenost
+  * Síla
+  * Obratnost
+  * Inteligence
+  * Energie
+  * Spiritualita
+  * Precisnost
+  * Zkušenost
 * Herní vlastnosti
  * Životy
  * Brnění
