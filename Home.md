@@ -11,3 +11,6 @@ Hrdinové jsou speciální jednotky. Platí pro ně stejná pravidla jako pro je
 
 ## Hrdinové - výpočty vlastností z atributů
 [Výpočty vlastností z atributů](https://github.com/Thiltal/boardytale_heroes/wiki/Hrdinov%C3%A9---v%C3%BDpo%C4%8Dty-vlastnost%C3%AD-z-atribut%C5%AF)
+
+# Příběhy
+Základem hry jsou příběhy. Každý příběh je připravený pro hrdiny dané úrovně, hrdinové mohou vstoupit i do příběhů s vyšší, či nižší doporučenou úrovní. 
